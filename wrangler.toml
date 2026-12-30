@@ -11,3 +11,6 @@ directory = "./dist"
 [[routes]]
 pattern = "ijson.williamfinken.com"
 custom_domain = true
+
+# Lets Cloudflare build a preview for each pull request; there's nothing to override.
+[previews]
